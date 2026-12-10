@@ -1,3 +1,6 @@
-# QA stack releases — 2026-12-08
+# QA stack releases — 2026-12-10
 
-_No new releases since the last run._
+
+## tooling
+
+- **Robocop (lint/format)** [9.5.1](https://pypi.org/project/robotframework-robocop/9.5.1/) — 2026-12-09
