@@ -1,4 +1,4 @@
-# QA stack releases — 2026-12-16
+# QA stack releases — 2026-12-17
 
 
 ## core
@@ -7,8 +7,8 @@
 
 ## desktop
 
-- **Appium Python client** [6.7.4](https://pypi.org/project/appium-python-client/6.7.4/) — 2026-12-12
 - **Appium Python client** [6.7.5](https://pypi.org/project/appium-python-client/6.7.5/) — 2026-12-12
 - **Appium Python client** [6.7.6](https://pypi.org/project/appium-python-client/6.7.6/) — 2026-12-12
 - **Appium Python client** [6.7.7](https://pypi.org/project/appium-python-client/6.7.7/) — 2026-12-13
 - **Appium Python client** [6.7.8](https://pypi.org/project/appium-python-client/6.7.8/) — 2026-12-16
+- **Appium Python client** [6.7.9](https://pypi.org/project/appium-python-client/6.7.9/) — 2026-12-17
