@@ -1,4 +1,4 @@
-# QA stack releases — 2026-12-24
+# QA stack releases — 2026-12-25
 
 
 ## core
