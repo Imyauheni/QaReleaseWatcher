@@ -1,4 +1,4 @@
-# QA stack releases — 2026-12-28
+# QA stack releases — 2026-12-29
 
 
 ## core
@@ -8,12 +8,17 @@
 - **Playwright (upstream)** [1.66.0](https://github.com/microsoft/playwright/releases/tag/v1.66.0) — 2026-12-10
 - **Playwright (upstream)** [1.66.1](https://github.com/microsoft/playwright/releases/tag/v1.66.1) — 2026-12-18
 
+## web
+
+- **SeleniumLibrary** [6.10.0](https://pypi.org/project/robotframework-seleniumlibrary/6.10.0/) — 2026-12-28
+
 ## desktop
 
-- **Appium Python client** [6.7.11](https://pypi.org/project/appium-python-client/6.7.11/) — 2026-12-19
 - **Appium Python client** [6.7.12](https://pypi.org/project/appium-python-client/6.7.12/) — 2026-12-20
 - **Appium Python client** [6.8.0](https://pypi.org/project/appium-python-client/6.8.0/) — 2026-12-27
 - **Appium Python client** [6.8.1](https://pypi.org/project/appium-python-client/6.8.1/) — 2026-12-28
+- **Appium Python client** [6.8.2](https://pypi.org/project/appium-python-client/6.8.2/) — 2026-12-29
+- **Appium Python client** [6.8.3](https://pypi.org/project/appium-python-client/6.8.3/) — 2026-12-29
 
 ## tooling
 
