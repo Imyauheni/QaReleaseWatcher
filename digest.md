@@ -1,4 +1,4 @@
-# QA stack releases — 2026-12-29
+# QA stack releases — 2026-12-30
 
 
 ## core
@@ -14,12 +14,13 @@
 
 ## desktop
 
-- **Appium Python client** [6.7.12](https://pypi.org/project/appium-python-client/6.7.12/) — 2026-12-20
-- **Appium Python client** [6.8.0](https://pypi.org/project/appium-python-client/6.8.0/) — 2026-12-27
-- **Appium Python client** [6.8.1](https://pypi.org/project/appium-python-client/6.8.1/) — 2026-12-28
-- **Appium Python client** [6.8.2](https://pypi.org/project/appium-python-client/6.8.2/) — 2026-12-29
 - **Appium Python client** [6.8.3](https://pypi.org/project/appium-python-client/6.8.3/) — 2026-12-29
+- **Appium Python client** [6.8.4](https://pypi.org/project/appium-python-client/6.8.4/) — 2026-12-29
+- **Appium Python client** [6.8.5](https://pypi.org/project/appium-python-client/6.8.5/) — 2026-12-30
+- **Appium Python client** [6.8.6](https://pypi.org/project/appium-python-client/6.8.6/) — 2026-12-30
+- **Appium Python client** [6.8.7](https://pypi.org/project/appium-python-client/6.8.7/) — 2026-12-30
 
 ## tooling
 
 - **Pabot (parallel)** [5.3.0](https://pypi.org/project/robotframework-pabot/5.3.0/) — 2026-12-18
+- **Robocop (lint/format)** [9.6.0](https://pypi.org/project/robotframework-robocop/9.6.0/) — 2026-12-30
